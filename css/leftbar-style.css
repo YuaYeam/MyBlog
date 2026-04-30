@@ -1,4 +1,0 @@
-.head-img {
-  background: url('{{ "images/HeadImg.jpg" | relURL }}');
-  width: 100%;
-  height: auto; }
