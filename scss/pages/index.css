@@ -1,0 +1,11 @@
+/*---字体---*/
+
+@font-face{
+    font-family: 'Outfit';
+    src: url('{{ "fonts/Outfit-VariableFont_wght.ttf" | relURL }}') format("ttf");
+    font-weight: 400 600;
+    font-style: normal;
+
+}
+
+/*---end---*/
