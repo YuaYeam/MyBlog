@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>编程 on My New Hugo Project</title><link>https://yuayeam.github.io/MyBlog/tags/%E7%BC%96%E7%A8%8B/</link><description>Recent content in 编程 on My New Hugo Project</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Sun, 03 May 2026 22:10:00 +0800</lastBuildDate><atom:link href="https://yuayeam.github.io/MyBlog/tags/%E7%BC%96%E7%A8%8B/index.xml" rel="self" type="application/rss+xml"/><item><title>AI开始写代码之后，人类工程师决定集体摆烂</title><link>https://yuayeam.github.io/MyBlog/posts/article-test5/</link><pubDate>Sun, 03 May 2026 22:10:00 +0800</pubDate><guid>https://yuayeam.github.io/MyBlog/posts/article-test5/</guid><description>&lt;h1 id="ai开始写代码之后人类工程师决定集体摆烂"&gt;AI开始写代码之后，人类工程师决定集体摆烂&lt;/h1&gt;
+&lt;p&gt;事情的起点很简单：&lt;/p&gt;
+&lt;p&gt;某天，一个AI生成了一个完整的后端系统。&lt;/p&gt;
+&lt;p&gt;然后顺手写了测试、文档、部署脚本，甚至还帮产品经理写了需求分析。&lt;/p&gt;
+&lt;p&gt;于是人类工程师沉默了三秒。&lt;/p&gt;
+&lt;p&gt;然后打开了短视频。&lt;/p&gt;
+&lt;h2 id="自动化的终点不是效率而是空虚"&gt;自动化的终点不是效率，而是空虚&lt;/h2&gt;
+&lt;p&gt;所谓自动化的理想状态，是：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;“机器替你做事，人类去做更高级的事。”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;现实版本是：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;“机器替你做事，人类去怀疑自己是不是还能做事。”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="开发流程的变化"&gt;开发流程的变化&lt;/h2&gt;
+&lt;p&gt;以前：&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;
+写代码 -&amp;gt; debug -&amp;gt; 崩溃 -&amp;gt; 重写 -&amp;gt; debug -&amp;gt; 活着
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;现在：&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;
+输入需求 -&amp;gt; AI生成代码 -&amp;gt; 运行成功 -&amp;gt; 人类怀疑人生
+&lt;/code&gt;&lt;/pre&gt;&lt;h2 id="cicd持续集成持续部署的真正含义"&gt;CI/CD（持续集成/持续部署）的真正含义&lt;/h2&gt;
+&lt;p&gt;CI/CD现在的解释已经进化了：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;CI：Continuous Imposter（持续冒充工程师）&lt;/li&gt;
+&lt;li&gt;CD：Continuous Depression（持续抑郁）&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="ai写代码的副作用"&gt;AI写代码的副作用&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;commit message开始比论文还规范&lt;/li&gt;
+&lt;li&gt;StackOverflow访问量下降，但“自我怀疑论坛”激增&lt;/li&gt;
+&lt;li&gt;人类开始手动加bug以证明自己还活着&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="结论"&gt;结论&lt;/h2&gt;
+&lt;p&gt;AI没有取代程序员。&lt;/p&gt;
+&lt;p&gt;它只是让程序员更清楚地意识到：&lt;/p&gt;
+&lt;p&gt;自己以前干的活，确实挺像手工体力劳动。&lt;/p&gt;</description></item></channel></rss>
