@@ -1,0 +1,1 @@
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}.card-group{min-width:100%;min-height:100%;margin:1% 0;display:flex;flex-direction:column;align-items:center}.card{display:flex;justify-content:center;flex-direction:column;max-width:90%;min-width:90%;max-height:70%;min-height:70%}
