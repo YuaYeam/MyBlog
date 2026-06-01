@@ -1,0 +1,1 @@
+(()=>{var e="/categories/发癫文学",t=e;document.querySelectorAll(".botton").forEach(e=>{e.getAttribute("href")===t&&e.classList.add(".active")})})()

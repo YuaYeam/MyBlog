@@ -1,0 +1,1 @@
+(()=>{var e="/tags/美食",t=e;document.querySelectorAll(".botton").forEach(e=>{alert(e.href),e.getAttribute("href")===t&&e.classList.add(".active")})})()

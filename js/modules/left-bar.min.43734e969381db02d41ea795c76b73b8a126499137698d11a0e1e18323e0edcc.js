@@ -1,0 +1,1 @@
+(()=>{var e="/tags/时间管理失败",t=e;document.querySelectorAll(".botton").forEach(e=>{alert(e.getAttribute("href")),e.getAttribute("href")===t&&e.classList.add(".active")})})()

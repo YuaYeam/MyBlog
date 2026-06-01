@@ -1,0 +1,1 @@
+(()=>{var e="/categories",t=window.location.pathname;alert(e),document.querySelectorAll(".botton").forEach(e=>{e.getAttribute("href")===t&&e.classList.add(".active")})})()

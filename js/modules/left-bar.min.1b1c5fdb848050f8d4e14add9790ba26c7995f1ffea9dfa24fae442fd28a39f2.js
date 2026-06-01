@@ -1,0 +1,1 @@
+(()=>{var e="/about",t=e;document.querySelectorAll(".botton").forEach(e=>{alert(console.log(e.getAttribute("href"))),console.log(e.href),e.getAttribute("href")===t&&e.classList.add(".active")})})()

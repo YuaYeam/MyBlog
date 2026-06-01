@@ -1,0 +1,1 @@
+(()=>{var e="/categories/日常抽象学";alert(e),document.querySelectorAll(".botton").forEach(e=>{e.getAttribute("href")===currentPath&&e.classList.add(".active")})})()

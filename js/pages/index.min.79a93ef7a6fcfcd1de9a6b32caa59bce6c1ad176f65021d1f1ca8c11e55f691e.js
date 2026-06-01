@@ -1,0 +1,1 @@
+(()=>{var e=document.querySelector(".featured-posts");e.addEventListener("wheel",t=>{t.preventDefault(),e.scrollTo({left:e.scrollLeft+t.deltaY,behavior:"smooth"})},{passive:!1})})()

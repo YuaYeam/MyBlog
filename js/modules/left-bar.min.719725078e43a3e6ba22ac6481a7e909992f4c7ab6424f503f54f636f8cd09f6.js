@@ -1,0 +1,1 @@
+(()=>{var e="/categories/精神系统日志";alert(e),document.querySelectorAll(".botton").forEach(e=>{e.getAttribute("href")===currentPath&&e.classList.add(".active")})})()

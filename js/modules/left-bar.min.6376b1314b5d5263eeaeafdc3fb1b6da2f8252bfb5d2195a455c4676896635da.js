@@ -1,0 +1,1 @@
+(()=>{var e="/tags/ai",t=e;document.querySelectorAll(".botton").forEach(e=>{e.getAttribute("href")===t&&e.classList.add(".active")})})()

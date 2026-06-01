@@ -1,0 +1,1 @@
+(()=>{var e="/tags/家电暴动",t=e;document.querySelectorAll(".botton").forEach(e=>{alert(console.log(e.getAttribute("href"))),console.log(e.href),e.getAttribute("href")===t&&e.classList.add(".active")})})()

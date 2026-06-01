@@ -1,0 +1,1 @@
+(()=>{var e="/tags/早餐",t=e;document.querySelectorAll(".botton").forEach(e=>{console.log(e.getAttribute("href")),console.log(e.href),e.getAttribute("href")===t&&e.classList.add(".active")})})()

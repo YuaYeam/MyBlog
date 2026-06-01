@@ -1,0 +1,1 @@
+(()=>{var e="/categories/赛博迷惑",t=window.location.pathname;alert(e),document.querySelectorAll(".botton").forEach(e=>{e.getAttribute("href")===t&&e.classList.add(".active")})})()

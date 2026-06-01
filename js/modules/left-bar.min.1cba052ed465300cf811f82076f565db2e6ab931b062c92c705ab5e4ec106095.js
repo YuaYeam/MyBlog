@@ -1,0 +1,1 @@
+(()=>{var e="/MyBlog"+window.location.pathname;alert(e),document.querySelectorAll(".botton").forEach(t=>{t.getAttribute("href")===e&&t.classList.add(".active")})})()

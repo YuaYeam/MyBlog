@@ -1,0 +1,1 @@
+(()=>{var e=window.location.href;document.querySelectorAll(".botton").forEach(t=>{t.getAttribute("href")===e&&(t.classList.add("active"),t.querySelector("svg").classList.add("active"))})})()

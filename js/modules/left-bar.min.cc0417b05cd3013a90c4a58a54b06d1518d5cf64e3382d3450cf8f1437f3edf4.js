@@ -1,0 +1,1 @@
+(()=>{var e="/tags/科技",t=e;document.querySelectorAll(".botton").forEach(e=>{console.log(e.getAttribute("href")),alert(console.log(e.href)),e.getAttribute("href")===t&&e.classList.add(".active")})})()

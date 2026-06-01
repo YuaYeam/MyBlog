@@ -1,0 +1,1 @@
+(()=>{var e="/tags/哲学";alert(e),document.querySelectorAll(".botton").forEach(e=>{e.getAttribute("href")===currentPath&&e.classList.add(".active")})})()

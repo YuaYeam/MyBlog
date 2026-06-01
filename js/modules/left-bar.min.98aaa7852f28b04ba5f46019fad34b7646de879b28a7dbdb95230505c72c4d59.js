@@ -1,0 +1,1 @@
+(()=>{var e="/posts/article-test8",t=e;document.querySelectorAll(".botton").forEach(e=>{e.getAttribute("href")===t&&e.classList.add("active")})})()

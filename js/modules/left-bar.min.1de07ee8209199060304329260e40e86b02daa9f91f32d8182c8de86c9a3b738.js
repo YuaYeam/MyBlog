@@ -1,0 +1,1 @@
+(()=>{var e="/categories/厨房朋克",t=e;document.querySelectorAll(".botton").forEach(e=>{e.getAttribute("href")===t&&e.classList.add("active")})})()

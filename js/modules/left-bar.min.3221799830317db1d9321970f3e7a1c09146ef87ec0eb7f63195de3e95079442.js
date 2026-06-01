@@ -1,0 +1,1 @@
+(()=>{var e="/tags/自动化",t=window.location.pathname;alert(e),document.querySelectorAll(".botton").forEach(e=>{e.getAttribute("href")===t&&e.classList.add(".active")})})()

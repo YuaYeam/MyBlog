@@ -1,0 +1,1 @@
+(()=>{var e=window.location.pathname;document.querySelectorAll(".botton").forEach(t=>{t.getAttribute("href")===e&&t.classList.add(".active")})})()
